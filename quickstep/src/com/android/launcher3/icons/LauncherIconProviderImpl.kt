@@ -77,6 +77,13 @@ constructor(
         fun Drawable.preprocess(resId: Int) =
             processor?.preprocessDrawable(this, resId, appInfo) ?: this
 
+        val otiumIcon = OtiumIcons.iconFor(appInfo.packageName)
+        if (otiumIcon != 0) {
+            try {
+                return mContext.getDrawable(otiumIcon)?.preprocess(otiumIcon)
+            } catch (_: NotFoundException) {}
+        }
+
         try {
             val resources = mContext.packageManager.getResourcesForApplication(appInfo)
             // Try to load the package item icon first

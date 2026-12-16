@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="otium_icon_calendar_bg">#714D71</color>
+    <color name="otium_icon_catima_bg">#456C89</color>
+    <color name="otium_icon_comaps_bg">#61744D</color>
+    <color name="otium_icon_contacts_bg">#A35F4E</color>
+    <color name="otium_icon_element_bg">#427A74</color>
+    <color name="otium_icon_fennec_bg">#2A251D</color>
+    <color name="otium_icon_gallery_bg">#906C38</color>
+    <color name="otium_icon_home_assistant_bg">#456C89</color>
+    <color name="otium_icon_jellyfin_bg">#473747</color>
+    <color name="otium_icon_k9_mail_bg">#C9B6B1</color>
+    <color name="otium_icon_lissen_bg">#2A251D</color>
+    <color name="otium_icon_newpipe_bg">#A35F4E</color>
+    <color name="otium_icon_paperless_bg">#61744D</color>
+    <color name="otium_icon_phone_bg">#61744D</color>
+    <color name="otium_icon_tempus_bg">#A35F4E</color>
+    <color name="otium_icon_wger_bg">#456C89</color>
+</resources>
