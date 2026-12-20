@@ -3,7 +3,7 @@
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp" android:height="108dp"
     android:viewportWidth="108" android:viewportHeight="108">
-    <group android:scaleX="1.00000" android:scaleY="1.00000" android:translateX="4.000" android:translateY="4.000">
+    <group android:translateX="4" android:translateY="4">
         <path android:pathData="M52 50A13 13 0 1 0 78 50A13 13 0 1 0 52 50Z" android:strokeColor="@color/otium_ic_launcher_ink" android:strokeWidth="2.6" android:fillColor="#00000000"/>
         <path android:pathData="M44.5 62.99A13 13 0 1 0 70.5 62.99A13 13 0 1 0 44.5 62.99Z" android:strokeColor="@color/otium_ic_launcher_ink" android:strokeWidth="2.6" android:fillColor="#00000000"/>
         <path android:pathData="M29.5 62.99A13 13 0 1 0 55.5 62.99A13 13 0 1 0 29.5 62.99Z" android:strokeColor="@color/otium_ic_launcher_ink" android:strokeWidth="2.6" android:fillColor="#00000000"/>
