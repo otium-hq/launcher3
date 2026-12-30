@@ -48,4 +48,5 @@
     <string name="trust_apps_help">Ayuda</string>
     <string name="trust_apps_info_hidden">Las aplicaciones ocultas y sus widgets no se muestran en la bandeja de aplicaciones</string>
     <string name="trust_apps_info_protected">Las aplicaciones protegidas requieren autenticación para ser abiertas desde la bandeja de aplicaciones</string>
+    <string name="otium_askbar_hint">Pregunta a Mercury</string>
 </resources>

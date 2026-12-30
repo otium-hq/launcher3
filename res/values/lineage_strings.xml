@@ -77,5 +77,5 @@
     <string name="trust_apps_help">Help</string>
     <string name="trust_apps_info_hidden">Hidden apps and their widgets are hidden from the drawer</string>
     <string name="trust_apps_info_protected">Protected apps require authentication to be opened from the launcher</string>
-    <string name="otium_askbar_hint" translatable="false">Ask anything…</string>
+    <string name="otium_askbar_hint">Ask Mercury</string>
 </resources>

@@ -16,12 +16,10 @@
 
 package com.android.launcher3.qsb
 
-import android.content.ActivityNotFoundException
-import android.content.Intent
-import android.util.Log
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
+import com.android.launcher3.BaseActivity
 import com.android.launcher3.R
 import javax.inject.Inject
 
@@ -31,29 +29,10 @@ open class QsbWidgetFactory @Inject constructor() {
     open fun createView(container: ViewGroup): View {
         val view =
             LayoutInflater.from(container.context).inflate(R.layout.otium_askbar, container, false)
-        val context = container.context
         view.findViewById<View>(R.id.otium_askbar).setOnClickListener {
-            val intent =
-                context.packageManager.getLaunchIntentForPackage(AGENT_PACKAGE)?.apply {
-                    addFlags(
-                        Intent.FLAG_ACTIVITY_NEW_TASK or
-                            Intent.FLAG_ACTIVITY_RESET_TASK_IF_NEEDED
-                    )
-                } ?: Intent(Intent.ACTION_ASSIST).apply {
-                    addCategory(Intent.CATEGORY_DEFAULT)
-                    addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-                }
-            try {
-                context.startActivity(intent)
-            } catch (e: ActivityNotFoundException) {
-                Log.w(TAG, "No activity to handle ask bar tap", e)
-            }
+            // Whoever has the assistant role, as with the power button: Mercury
+            BaseActivity.fromContext<BaseActivity>(container.context).showAssist(null)
         }
         return view
-    }
-
-    private companion object {
-        const val TAG = "OtiumAskBar"
-        const val AGENT_PACKAGE = "ai.openclaw.app"
     }
 }

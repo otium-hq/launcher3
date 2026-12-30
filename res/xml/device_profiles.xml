@@ -166,6 +166,19 @@
             launcher:startAlignTaskbarLandscape="true"
             launcher:canBeDefault="true" />
 
+        <!-- Of equally close options the first counts, so a Pixel gets this grid -->
+        <display-option
+            launcher:name="Large Phone"
+            launcher:minWidthDps="406"
+            launcher:minHeightDps="694"
+            launcher:iconImageSize="60"
+            launcher:iconTextSize="13.0"
+            launcher:allAppsBorderSpace="16"
+            launcher:allAppsCellHeight="104"
+            launcher:startAlignTaskbar="true"
+            launcher:startAlignTaskbarLandscape="true"
+            launcher:canBeDefault="true" />
+
     </grid-option>
 
     <grid-option

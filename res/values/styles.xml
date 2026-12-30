@@ -385,6 +385,7 @@
     <!-- Base theme for BubbleTextView and sub classes -->
     <style name="BaseIcon" parent="BaseIconUnBounded">
         <item name="android:lines">1</item>
+        <item name="android:fontFamily">variable-title-small</item>
     </style>
 
     <!-- Base theme for AllApps BubbleTextViews -->

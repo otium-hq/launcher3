@@ -253,6 +253,9 @@ class WorkspaceItemProcessor(
                             c.hasRestoreFlag(WorkspaceItemInfo.FLAG_RESTORE_STARTED) -> {
                                 // Restore has started once.
                             }
+                            c.hasRestoreFlag(WorkspaceItemInfo.FLAG_AUTOINSTALL_ICON) -> {
+                                // An app of our home screen: its place waits until it's installed
+                            }
                             installingPkgs.containsKey(tempPackageKey) || isPreArchivedShortcut -> {
                                 // App restore has started. Update the flag
                                 c.restoreFlag =

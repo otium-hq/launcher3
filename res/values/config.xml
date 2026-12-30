@@ -132,7 +132,14 @@
         <item>@dimen/swipe_up_max_velocity</item>
     </array>
 
-    <string-array name="filtered_components" ></string-array>
+    <!-- Not in the app list: Lineage's phone and contacts, which ours replace, and the apps that only work in the background -->
+    <string-array name="filtered_components" translatable="false">
+        <item>com.android.dialer/com.android.dialer.main.impl.MainActivity</item>
+        <item>com.android.contacts/com.android.contacts.activities.PeopleActivity</item>
+        <item>ai.openclaw.app/ai.openclaw.app.MainActivity</item>
+        <item>at.bitfire.davdroid/at.bitfire.davdroid.ui.AccountsActivity</item>
+        <item>run.otium.ntfy/io.heckel.ntfy.ui.MainActivity</item>
+    </string-array>
     <string-array name="default_featured_widget_apps" translatable="false">
     </string-array>
 
