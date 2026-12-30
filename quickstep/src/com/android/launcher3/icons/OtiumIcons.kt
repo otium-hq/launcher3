@@ -33,6 +33,7 @@ object OtiumIcons {
             "org.jellyfin.mobile" to R.mipmap.ic_otium_jellyfin,
             "com.fsck.k9" to R.mipmap.ic_otium_k9_mail,
             "org.grakovne.lissen" to R.mipmap.ic_otium_lissen,
+            "org.fossify.messages" to R.mipmap.ic_otium_messages,
             "org.schabi.newpipe" to R.mipmap.ic_otium_newpipe,
             "de.astubenbord.paperless_mobile" to R.mipmap.ic_otium_paperless,
             "org.askanen.kromite" to R.mipmap.ic_otium_kromite,
