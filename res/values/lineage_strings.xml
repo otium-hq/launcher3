@@ -78,4 +78,18 @@
     <string name="trust_apps_info_hidden">Hidden apps and their widgets are hidden from the drawer</string>
     <string name="trust_apps_info_protected">Protected apps require authentication to be opened from the launcher</string>
     <string name="otium_askbar_hint">Ask Mercury</string>
+    <string name="otium_name_browser">Browser</string>
+    <string name="otium_name_passwords">Passwords</string>
+    <string name="otium_name_mail">Mail</string>
+    <string name="otium_name_phone">Phone</string>
+    <string name="otium_name_messages">Messages</string>
+    <string name="otium_name_contacts">Contacts</string>
+    <string name="otium_name_calendar">Calendar</string>
+    <string name="otium_name_photos">Photos</string>
+    <string name="otium_name_chat">Chat</string>
+    <string name="otium_name_maps">Maps</string>
+    <string name="otium_name_documents">Documents</string>
+    <string name="otium_name_workouts">Workouts</string>
+    <string name="otium_name_videos">Videos</string>
+    <string name="otium_name_cards">Cards</string>
 </resources>

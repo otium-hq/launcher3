@@ -581,6 +581,12 @@ constructor(
                     entry.contentDescription,
                 )
             else entry.contentDescription
+        // Reason: only the app itself, its shortcuts say what they do
+        val otiumName = OtiumNames.nameFor(info.targetPackage)
+        if (otiumName != 0 && info.itemType == Favorites.ITEM_TYPE_APPLICATION) {
+            info.title = context.getString(otiumName)
+            info.contentDescription = info.title
+        }
         info.bitmap = entry.bitmap
         // Clear any previously set appTitle, if the packageOverride is no longer valid
         info.appTitle = null

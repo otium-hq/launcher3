@@ -49,4 +49,18 @@
     <string name="trust_apps_info_hidden">Las aplicaciones ocultas y sus widgets no se muestran en la bandeja de aplicaciones</string>
     <string name="trust_apps_info_protected">Las aplicaciones protegidas requieren autenticación para ser abiertas desde la bandeja de aplicaciones</string>
     <string name="otium_askbar_hint">Pregunta a Mercury</string>
+    <string name="otium_name_browser">Navegador</string>
+    <string name="otium_name_passwords">Contraseñas</string>
+    <string name="otium_name_mail">Correo</string>
+    <string name="otium_name_phone">Teléfono</string>
+    <string name="otium_name_messages">Mensajes</string>
+    <string name="otium_name_contacts">Contactos</string>
+    <string name="otium_name_calendar">Calendario</string>
+    <string name="otium_name_photos">Fotos</string>
+    <string name="otium_name_chat">Chat</string>
+    <string name="otium_name_maps">Mapas</string>
+    <string name="otium_name_documents">Documentos</string>
+    <string name="otium_name_workouts">Entrenamientos</string>
+    <string name="otium_name_videos">Vídeos</string>
+    <string name="otium_name_cards">Tarjetas</string>
 </resources>
