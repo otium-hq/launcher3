@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <color name="otium_icon_bitwarden_bg">#8D6A50</color>
     <color name="otium_icon_calendar_bg">#825682</color>
     <color name="otium_icon_catima_bg">#4C7BA0</color>
     <color name="otium_icon_comaps_bg">#6E8556</color>

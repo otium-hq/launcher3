@@ -23,6 +23,7 @@ import com.android.launcher3.R
 object OtiumIcons {
     private val PACKAGE_ICONS: Map<String, Int> =
         mapOf(
+            "com.x8bit.bitwarden" to R.mipmap.ic_otium_bitwarden,
             "org.fossify.calendar" to R.mipmap.ic_otium_calendar,
             "me.hackerchick.catima" to R.mipmap.ic_otium_catima,
             "app.comaps.fdroid" to R.mipmap.ic_otium_comaps,
