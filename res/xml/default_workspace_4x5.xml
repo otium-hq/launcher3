@@ -44,7 +44,7 @@
     <autoinstall launcher:packageName="de.astubenbord.paperless_mobile" launcher:className="." launcher:screen="0" launcher:x="0" launcher:y="3" />
     <autoinstall launcher:packageName="com.fsck.k9" launcher:className="." launcher:screen="0" launcher:x="1" launcher:y="3" />
     <autoinstall launcher:packageName="org.fossify.contacts" launcher:className="." launcher:screen="0" launcher:x="2" launcher:y="3" />
-    <autoinstall launcher:packageName="org.fossify.gallery" launcher:className="." launcher:screen="0" launcher:x="3" launcher:y="3" />
+    <autoinstall launcher:packageName="app.alextran.immich" launcher:className="." launcher:screen="0" launcher:x="3" launcher:y="3" />
     <autoinstall launcher:packageName="org.fossify.calendar" launcher:className="." launcher:screen="0" launcher:x="0" launcher:y="4" />
     <autoinstall launcher:packageName="org.fossify.messages" launcher:className="." launcher:screen="0" launcher:x="1" launcher:y="4" />
     <autoinstall launcher:packageName="com.android.deskclock" launcher:className="." launcher:screen="0" launcher:x="2" launcher:y="4" />

@@ -29,6 +29,7 @@ object OtiumIcons {
             "app.comaps.fdroid" to R.mipmap.ic_otium_comaps,
             "org.fossify.contacts" to R.mipmap.ic_otium_contacts,
             "io.element.android.x" to R.mipmap.ic_otium_element,
+            "app.alextran.immich" to R.mipmap.ic_otium_gallery,
             "org.fossify.gallery" to R.mipmap.ic_otium_gallery,
             "io.homeassistant.companion.android.minimal" to R.mipmap.ic_otium_home_assistant,
             "org.jellyfin.mobile" to R.mipmap.ic_otium_jellyfin,

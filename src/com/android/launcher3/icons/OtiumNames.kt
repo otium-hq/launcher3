@@ -30,6 +30,7 @@ object OtiumNames {
             "org.fossify.messages" to R.string.otium_name_messages,
             "org.fossify.contacts" to R.string.otium_name_contacts,
             "org.fossify.calendar" to R.string.otium_name_calendar,
+            "app.alextran.immich" to R.string.otium_name_photos,
             "org.fossify.gallery" to R.string.otium_name_photos,
             "io.element.android.x" to R.string.otium_name_chat,
             "app.comaps.fdroid" to R.string.otium_name_maps,
